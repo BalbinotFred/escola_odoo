@@ -1,0 +1,65 @@
+<odoo>
+    <record model="ir.ui.view" id="wb_student_tree_view">
+        <field name="name">wb.student.tree.view</field>
+        <field name="model">wb.student</field>
+        <field name="arch" type="xml">
+            <tree decoration-danger="status == 'reproved'"
+                  decoration-success="status == 'approved'"
+                  decoration-warning="status == 'pending'">
+                <field name="name"/>
+                <field name="class_ids"/>
+                <field name="age"/>
+                <field name="record_date"/>
+                <field name="status"/>
+            </tree>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="wb_student_form_view">
+        <field name="name">wb.student.form.view</field>
+        <field name="model">wb.student</field>
+        <field name="arch" type="xml">
+            <form string="Student">
+                <sheet>
+                    <group>
+                        <field name="image" widget="image"/>
+                        <field name="name"/>
+                        <field name="age"/>
+                        <field name="class_ids"/>
+                        <field name="record_date"/>
+                        <field name="status" readonly="1"/>
+                    </group>
+                    <notebook>
+                        <page string="Student Line">
+                            <group>
+                                <field name="class_ids"/>
+                                <field name="age"/>
+                            </group>
+                        </page>
+                        <page string="Grades">
+                            <field name="info_status" readonly="1">
+                                <tree decoration-danger="status == 'reproved'"
+                                      decoration-success="status == 'approved'">
+                                    <field name="escholar_class_id"/>
+                                    <field name="professor_id"/>
+                                    <field name="grade_1"/>
+                                    <field name="grade_2"/>
+                                    <field name="grade_3"/>
+                                    <field name="grade_4"/>
+                                    <field name="avg_grade"/>
+                                    <field name="status"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="wb_student_action">
+        <field name="name">Student</field>
+        <field name="res_model">wb.student</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

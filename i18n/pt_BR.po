@@ -1,0 +1,287 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* school
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-06-25 18:04+0000\n"
+"PO-Revision-Date: 2024-06-25 18:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_professor__age
+#: model:ir.model.fields,field_description:school.field_wb_student__age
+msgid "Age"
+msgstr "Idade"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student__name
+msgid "Name"
+msgstr "Estudante"
+
+#. module: school
+#: model:ir.model.fields.selection,name:school.selection__wb_student__status__approved
+#: model:ir.model.fields.selection,name:school.selection__wb_student_grade__status__approved
+msgid "Approved"
+msgstr "Aprovado"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__avg_grade
+msgid "Average Grade"
+msgstr "Média"
+
+#. module: school
+#: model:ir.model,name:school.model_wb_escholar_class
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__escholar_class_id
+msgid "Class"
+msgstr "Matéria"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__create_uid
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__create_uid
+#: model:ir.model.fields,field_description:school.field_wb_professor__create_uid
+#: model:ir.model.fields,field_description:school.field_wb_school_year__create_uid
+#: model:ir.model.fields,field_description:school.field_wb_student__create_uid
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__create_uid
+msgid "Created by"
+msgstr "Criado Por"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__create_date
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__create_date
+#: model:ir.model.fields,field_description:school.field_wb_professor__create_date
+#: model:ir.model.fields,field_description:school.field_wb_school_year__create_date
+#: model:ir.model.fields,field_description:school.field_wb_student__create_date
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__display_name
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__display_name
+#: model:ir.model.fields,field_description:school.field_wb_professor__display_name
+#: model:ir.model.fields,field_description:school.field_wb_school_year__display_name
+#: model:ir.model.fields,field_description:school.field_wb_student__display_name
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__display_name
+msgid "Display Name"
+msgstr "Nome Exibido"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_school_year__end_date
+msgid "End Date"
+msgstr "Data Final"
+
+#. module: school
+#: model:ir.actions.act_window,name:school.wb_escholar_class_action
+msgid "Escholar Class"
+msgstr "Matéria"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_escholar_class_menu
+msgid "Escholar Class List"
+msgstr "Matéria"
+
+#. module: school
+#: model_terms:ir.ui.view,arch_db:school.wb_escholar_class_form_view
+msgid "Escholar class"
+msgstr "Matéria"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__grade_post_id
+msgid "Grade"
+msgstr "Lançamento"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__grade_1
+msgid "Grade 1"
+msgstr "Nota 1"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__grade_2
+msgid "Grade 2"
+msgstr "Nota 2"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__grade_3
+msgid "Grade 3"
+msgstr "Nota 3"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__grade_4
+msgid "Grade 4"
+msgstr "Nota 4"
+
+#. module: school
+#: model:ir.actions.act_window,name:school.wb_grade_post_action
+#: model:ir.model,name:school.model_wb_grade_post
+#: model:ir.ui.menu,name:school.wb_grade_post_menu
+#: model_terms:ir.ui.view,arch_db:school.wb_grade_post_form_view
+msgid "Grade Post"
+msgstr "Lançamento de Notas"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__grade_ids
+msgid "Grades"
+msgstr "Notas"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__id
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__id
+#: model:ir.model.fields,field_description:school.field_wb_professor__id
+#: model:ir.model.fields,field_description:school.field_wb_school_year__id
+#: model:ir.model.fields,field_description:school.field_wb_student__id
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__id
+msgid "ID"
+msgstr ""
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student__info_status
+msgid "Info Status"
+msgstr "Informações"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__write_uid
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__write_uid
+#: model:ir.model.fields,field_description:school.field_wb_professor__write_uid
+#: model:ir.model.fields,field_description:school.field_wb_school_year__write_uid
+#: model:ir.model.fields,field_description:school.field_wb_student__write_uid
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__write_date
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__write_date
+#: model:ir.model.fields,field_description:school.field_wb_professor__write_date
+#: model:ir.model.fields,field_description:school.field_wb_school_year__write_date
+#: model:ir.model.fields,field_description:school.field_wb_student__write_date
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_school_classes__class_name
+#: model:ir.ui.menu,name:school.wb_school_classes_menu
+msgid "Class Name"
+msgstr "Turma"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_class_schedule__schedule_name
+#: model:ir.ui.menu,name:school.wb_class_schedule_menu
+msgid "Class Schedule"
+msgstr "Turno"
+
+
+#. module: school
+#: model:ir.model.fields.selection,name:school.selection__wb_student__status__pending
+msgid "Pending"
+msgstr "Pendente"
+
+#. module: school
+#: model:ir.actions.act_window,name:school.wb_professor_action
+#: model:ir.model.fields,field_description:school.field_wb_escholar_class__professor_ids
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__professor_id
+#: model_terms:ir.ui.view,arch_db:school.wb_professor_form_view
+msgid "Professor"
+msgstr "Professor"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_professor__name
+msgid "Name"
+msgstr "Professor"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_professor_menu
+msgid "Professor List"
+msgstr "Lista de Professores"
+
+#. module: school
+#: model:ir.model,name:school.model_wb_professor
+msgid "Professor Profile"
+msgstr "Perfil do Professor"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_professor__record_date
+#: model:ir.model.fields,field_description:school.field_wb_student__record_date
+msgid "Record Date"
+msgstr "Data de Criação"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_main_register
+msgid "Register"
+msgstr "Cadastros"
+
+#. module: school
+#: model:ir.model.fields.selection,name:school.selection__wb_student__status__reproved
+#: model:ir.model.fields.selection,name:school.selection__wb_student_grade__status__reproved
+msgid "Reproved"
+msgstr "Reprovado"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_school_root_menu
+msgid "School"
+msgstr "Escola"
+
+#. module: school
+#: model:ir.actions.act_window,name:school.wb_school_year_action
+#: model:ir.model,name:school.model_wb_school_year
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__school_year_id
+#: model:ir.ui.menu,name:school.wb_school_year_menu
+#: model_terms:ir.ui.view,arch_db:school.wb_school_year_form_view
+msgid "School Year"
+msgstr "Ano Escolar"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_grade_post__name
+msgid "Name"
+msgstr "Ano"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_school_year__start_date
+msgid "Start Date"
+msgstr "Data Inicial"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_student__status
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__status
+msgid "Status"
+msgstr "Situação"
+
+#. module: school
+#: model:ir.actions.act_window,name:school.wb_student_action
+#: model:ir.model.fields,field_description:school.field_wb_student_grade__student_id
+#: model_terms:ir.ui.view,arch_db:school.wb_student_form_view
+msgid "Student"
+msgstr "Estudante"
+
+#. module: school
+#: model:ir.model,name:school.model_wb_student_grade
+msgid "Student Grade"
+msgstr "Nota do Estudante"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_student_menu
+msgid "Student List"
+msgstr "Lista de Estudantes"
+
+#. module: school
+#: model:ir.model,name:school.model_wb_student
+msgid "Student Profile"
+msgstr "Perfil do Estudante"
+
+#. module: school
+#: model:ir.model.fields,field_description:school.field_wb_school_year__student_ids
+msgid "Students"
+msgstr "Estudantes"
+
+#. module: school
+#: model:ir.ui.menu,name:school.wb_main_configurator
+msgid "Configurations"
+msgstr "Configurações"

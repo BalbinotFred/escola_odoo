@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+access_wb_student_user,acces.wb.student.user,model_wb_student,base.group_user,1,1,1,1
+access_wb_professor_user,acces.wb.professor.user,model_wb_professor,base.group_user,1,1,1,1
+access_wb_escholar_class_user,acces.wb.escholar.class.user,model_wb_escholar_class,base.group_user,1,1,1,1
+access_wb_student_grade_user,acces.wb.student.grade.user,model_wb_student_grade,base.group_user,1,1,1,1
+access_wb_school_year_user,acces.wb.school.year.user,model_wb_school_year,base.group_user,1,1,1,1
+access_wb_grade_post_user,acces.wb.grade.post.user,model_wb_grade_post,base.group_user,1,1,1,1
+access_wb_school_classes_user,acces.wb.school.classes.user,model_wb_school_classes,base.group_user,1,1,1,1
+access_wb_school_class_student_user,acces.wb.school.class.student.user,model_wb_school_class_student,base.group_user,1,1,1,1
+access_wb_class_schedule_user,acces.wb.class.schedule.user,model_wb_class_schedule,base.group_user,1,1,1,1

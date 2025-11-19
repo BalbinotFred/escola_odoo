@@ -1,0 +1,21 @@
+<odoo>
+    <data>
+        <menuitem id="wb_school_root_menu" web_icon="school,static/description/icon.png" name="School">
+            <menuitem id="wb_grade_post_menu" action="wb_grade_post_action" name="Grade Post"/>
+            <menuitem id="wb_main_register" name="Register">
+                <menuitem id="wb_list_separator_menu1" name="Cadastros">
+                    <menuitem id="wb_student_menu" action="wb_student_action" name="Student List"/>
+                    <menuitem id="wb_professor_menu" action="wb_professor_action" name="Professor List"/>
+                    <menuitem id="wb_escholar_class_menu" action="wb_escholar_class_action" name="Escholar Class List"/>
+                </menuitem>
+            </menuitem>
+            <menuitem id="wb_main_configurator" name="Configurations">
+                <menuitem id="wb_list_separator_menu2" name="Configurations">
+                    <menuitem id="wb_school_year_menu" action="wb_school_year_action" name="School Year"/>
+                    <menuitem id="wb_class_schedule_menu" action="wb_class_schedule_action" name="Class Schedule"/>
+                    <menuitem id="wb_school_classes_menu" action="wb_school_classes_action" name="School Classes List"/>
+                </menuitem>
+            </menuitem>
+        </menuitem>
+    </data>
+</odoo>

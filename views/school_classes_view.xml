@@ -1,0 +1,36 @@
+<odoo>
+
+    <record model="ir.ui.view" id="wb_school_classes_tree_view">
+        <field name="name">wb.school.classes.tree.view</field>
+        <field name="model">wb.school.classes</field>
+        <field name="arch" type="xml">
+           <tree>
+               <field name="name"/>
+               <field name="professor_ids"/>
+           </tree>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="wb_school_classes_form_view">
+        <field name="name">wb.school.classes.form.view</field>
+        <field name="model">wb.school.classes</field>
+        <field name="arch" type="xml">
+            <form string="School Classes">
+                <group>
+                    <field name="name"/>
+                    <field name="professor_ids"/>
+                    <field name="student_ids">
+                        <tree editable="bottom">
+                            <field name="student_id"/>
+                        </tree>
+                    </field>
+                </group>
+            </form>
+        </field>
+    </record>
+        <record model="ir.actions.act_window" id="wb_school_classes_action">
+           <field name="name">Turmas</field>
+           <field name="res_model">wb.school.classes</field>
+           <field name="view_mode">tree,form</field>
+        </record>
+</odoo>

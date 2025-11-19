@@ -1,0 +1,34 @@
+<odoo>
+
+    <record model="ir.ui.view" id="wb_escholar_class_tree_view">
+        <field name="name">wb.escholar_class.tree.view</field>
+        <field name="model">wb.escholar_class</field>
+        <field name="arch" type="xml">
+           <tree>
+               <field name="name"/>
+               <field name="professor_ids"/>
+           </tree>
+        </field>
+    </record>
+
+    <record model="ir.ui.view" id="wb_escholar_class_form_view">
+        <field name="name">wb.escholar_class.form.view</field>
+        <field name="model">wb.escholar_class</field>
+        <field name="arch" type="xml">
+            <form string="Escholar class">
+                <group>
+                    <field name="name"/>
+                    <field name="professor_ids"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="wb_escholar_class_action">
+           <field name="name">Escholar Class</field>
+           <field name="res_model">wb.escholar_class</field>
+           <field name="view_mode">tree,form</field>
+    </record>
+
+
+</odoo>

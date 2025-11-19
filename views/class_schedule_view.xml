@@ -1,0 +1,34 @@
+<odoo>
+
+    <record id="class_schedule" model="ir.ui.view">
+        <field name="name">wb.class.schedule.tree.view</field>
+        <field name="model">wb.class.schedule</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="schedule_name"/>
+                <field name="professor_id"/>
+                <field name="student_ids"/>
+            </tree>
+        </field>
+    </record>
+    <record model="ir.ui.view" id="wb_class_schedule_form_view">
+        <field name="name">wb.class.schedule.form.view</field>
+        <field name="model">wb.class.schedule</field>
+        <field name="arch" type="xml">
+            <form string="Class Schedule">
+                <group>
+                    <field name="schedule_name"/>
+                    <field name="professor_id"/>
+                    <field name="student_ids"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="wb_class_schedule_action">
+           <field name="name">Class Schedule</field>
+           <field name="res_model">wb.class.schedule</field>
+           <field name="view_mode">tree,form</field>
+    </record>
+
+</odoo>
